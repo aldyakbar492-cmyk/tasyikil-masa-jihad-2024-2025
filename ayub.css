@@ -1,0 +1,38 @@
+.cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+body {
+    background-color: rgb(65, 64, 64);
+}
+
+h1 {
+    text-align: center;
+    color: aliceblue;
+}
+
+/* Card */
+.cars {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 10px black;
+    overflow: hidden;
+}
+
+.cars h4 {
+    padding-left: 10px;
+}
+
+.cars p {
+    padding: 10px;
+}
+
+/* HP */
+@media (max-width: 768px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
